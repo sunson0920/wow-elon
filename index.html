@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$WOW · Elon Said It. The Internet Lost It.</title>
+<meta name="description" content="$WOW — the one-word meme Elon Musk dropped across X that hit Weibo's hot search: 马斯克发Wow成网络热梗.">
+<meta property="og:title" content="$WOW · Elon Said It. The Internet Lost It.">
+<meta property="og:description" content="One word. Four replies. Whole internet. $WOW">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#F3BA2F;--yel:#FFD84D;--org:#FF6A1A;--mars:#C2410C;--blk:#0B0906;--ink:#141009;--cream:#FFF4D6;--red:#E8361C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--blk);color:var(--cream);font-family:Rubik,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.bang{font-family:Bangers,Impact,sans-serif;letter-spacing:.04em;font-weight:400}
+.dots{background-image:radial-gradient(rgba(243,186,47,.22) 1.4px,transparent 1.6px);background-size:14px 14px}
+/* breaking bar */
+.breaking{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:stretch;height:44px;background:var(--gold);color:var(--blk);border-bottom:3px solid var(--blk)}
+.breaking .tag{background:var(--red);color:#fff;padding:0 16px;display:flex;align-items:center;font-family:Bangers;font-size:22px;letter-spacing:.08em;white-space:nowrap;clip-path:polygon(0 0,100% 0,88% 100%,0 100%);padding-right:28px}
+.breaking .tag i{width:10px;height:10px;border-radius:50%;background:#fff;margin-right:8px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.2}}
+.tick{flex:1;overflow:hidden;display:flex;align-items:center;font-weight:800;font-size:14px;text-transform:uppercase;white-space:nowrap}
+.tick span{display:inline-block;padding-left:100%;animation:tick 32s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+.breaking nav{display:flex;gap:4px;align-items:center;padding:0 10px;background:var(--blk)}
+.breaking nav a{color:var(--gold);text-decoration:none;font-family:Bangers;font-size:19px;padding:4px 9px;border-radius:6px}
+.breaking nav a:hover{background:var(--gold);color:var(--blk)}
+.breaking nav .buy{background:var(--org);color:#fff}
+/* hero */
+.hero{position:relative;min-height:100vh;padding:84px 5vw 40px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:4vw;align-items:center;overflow:hidden;
+background:radial-gradient(ellipse at 70% 40%,rgba(255,106,26,.45),transparent 60%),radial-gradient(ellipse at 10% 90%,rgba(243,186,47,.25),transparent 55%),linear-gradient(180deg,#1a0d04,#0b0906)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 70% 45%,rgba(243,186,47,.07) 0 6deg,transparent 6deg 14deg);animation:spin 80s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wowstack{position:relative;z-index:2}
+.wowstack .kicker{display:inline-block;background:var(--cream);color:var(--blk);font-weight:900;padding:6px 14px;border:3px solid var(--blk);box-shadow:5px 5px 0 var(--org);transform:rotate(-2deg);font-size:15px;text-transform:uppercase}
+.bigwow{display:flex;line-height:.8;margin:18px 0 6px;font-family:Bangers;font-size:clamp(110px,17vw,270px)}
+.bigwow b{font-weight:400;color:var(--yel);-webkit-text-stroke:5px var(--blk);text-shadow:6px 6px 0 var(--org),12px 12px 0 var(--blk);display:inline-block;animation:bob 1.8s ease-in-out infinite}
+.bigwow b:nth-child(2){animation-delay:.2s;color:var(--gold)}
+.bigwow b:nth-child(3){animation-delay:.4s}
+@keyframes bob{50%{transform:translateY(-14px) rotate(-3deg)}}
+.ticker{font-family:Bangers;font-size:clamp(28px,3.4vw,46px);color:var(--org);letter-spacing:.06em}
+.lede{font-size:clamp(16px,1.4vw,20px);line-height:1.5;max-width:520px;margin:10px 0 22px;color:#f7e6bd}
+.lede em{color:var(--yel);font-style:normal;font-weight:800}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.btn{font-family:Bangers;font-size:24px;letter-spacing:.06em;padding:12px 24px;border:3px solid var(--blk);border-radius:14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,box-shadow .12s}
+.btn.g{background:var(--gold);color:var(--blk);box-shadow:6px 6px 0 var(--blk),6px 6px 0 3px var(--gold)}
+.btn.o{background:var(--org);color:#fff;box-shadow:6px 6px 0 var(--blk),6px 6px 0 3px var(--org)}
+.btn.k{background:var(--blk);color:var(--gold);border-color:var(--gold);box-shadow:6px 6px 0 var(--gold)}
+.btn:hover{transform:translate(-2px,-2px) rotate(-1deg)}
+.btn:active{transform:translate(3px,3px);box-shadow:none}
+.ca{display:flex;align-items:center;gap:0;max-width:520px;border:3px solid var(--gold);border-radius:14px;overflow:hidden;background:rgba(0,0,0,.6)}
+.ca .lab{background:var(--gold);color:var(--blk);font-weight:900;padding:12px 14px;font-size:13px;white-space:nowrap}
+.ca code{flex:1;padding:12px;font-size:15px;color:var(--yel);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:ui-monospace,Menlo,monospace}
+.ca button{background:var(--org);color:#fff;border:0;border-left:3px solid var(--gold);font-family:Bangers;font-size:20px;padding:10px 16px;cursor:pointer;letter-spacing:.05em}
+.chainpill{display:inline-flex;gap:8px;align-items:center;margin-top:12px;font-weight:800;font-size:13px;color:var(--gold);text-transform:uppercase;letter-spacing:.08em}
+.chainpill i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.poster{position:relative;z-index:2}
+.frame{position:relative;border:6px solid var(--blk);outline:4px solid var(--gold);border-radius:8px;transform:rotate(2.2deg);box-shadow:18px 18px 0 var(--org),18px 18px 0 6px var(--blk);overflow:hidden;background:#000}
+.frame img{width:100%;height:auto;aspect-ratio:2.1/1;object-fit:cover;object-position:62% 50%}
+.frame .cap{position:absolute;left:0;bottom:0;background:var(--yel);color:var(--blk);font-family:Bangers;font-size:20px;padding:4px 14px;border-top-right-radius:10px;letter-spacing:.06em}
+.poster .logo{height:auto;position:absolute;left:-30px;bottom:-90px;width:42%;border:5px solid var(--blk);border-radius:22px;transform:rotate(-6deg);box-shadow:10px 10px 0 var(--gold);animation:bob 3s ease-in-out infinite}
+.poster .burst{position:absolute;right:-10px;top:-70px;width:180px;height:180px;display:grid;place-items:center;font-family:Bangers;font-size:30px;color:var(--blk);text-align:center;line-height:.95;transform:rotate(12deg);
+background:var(--yel);clip-path:polygon(50% 0,61% 18%,80% 6%,79% 28%,100% 25%,88% 44%,100% 60%,80% 64%,86% 86%,64% 78%,55% 100%,44% 80%,24% 94%,24% 72%,0 74%,13% 56%,0 38%,20% 34%,14% 12%,36% 20%);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:rotate(12deg) scale(1.08)}}
+.floaters{position:absolute;inset:0;pointer-events:none;z-index:1}
+.fl{position:absolute;font-size:34px;animation:float 9s linear infinite;opacity:.9;filter:drop-shadow(3px 3px 0 #000)}
+.fl.bub{font-family:Bangers;font-size:22px;background:var(--cream);color:var(--blk);padding:6px 12px;border-radius:50%/60%;border:3px solid var(--blk)}
+.fl.bub:after{content:"";position:absolute;left:12px;bottom:-10px;border:8px solid transparent;border-top-color:var(--blk)}
+@keyframes float{0%{transform:translateY(110vh) rotate(0)}100%{transform:translateY(-30vh) rotate(360deg)}}
+/* marquee */
+.mq{background:var(--org);color:var(--blk);border-block:4px solid var(--blk);overflow:hidden;transform:rotate(-1.5deg);margin:30px -10px;position:relative;z-index:3}
+.mq div{display:flex;gap:30px;white-space:nowrap;animation:tick 22s linear infinite;font-family:Bangers;font-size:42px;padding:8px 0;width:max-content}
+.mq div span:nth-child(odd){color:var(--cream);-webkit-text-stroke:2px var(--blk)}
+section{position:relative}
+.sh{font-family:Bangers;font-size:clamp(48px,7vw,104px);line-height:.9;color:var(--yel);-webkit-text-stroke:3px var(--blk);text-shadow:5px 5px 0 var(--org),9px 9px 0 var(--blk);letter-spacing:.03em}
+.sub{color:#f2d9a6;font-size:18px;max-width:640px;line-height:1.55}
+.wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+/* assemble */
+.assemble{height:240vh}
+.assemble .stick{position:sticky;top:44px;height:calc(100vh - 44px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:0 6vw;overflow:hidden}
+.tiles{position:relative;width:min(44vw,560px);aspect-ratio:496/363;justify-self:center}
+.tiles.done .tile{box-shadow:none;transform:scale(1.006)!important}.tiles:after{content:"";position:absolute;inset:0;background:url(logo.webp) center/100% 100%;opacity:0;transition:opacity .35s;border-radius:3px}.tiles.done:after{opacity:1}.tiles.done{filter:drop-shadow(10px 10px 0 #FF6A1A) drop-shadow(0 0 30px rgba(243,186,47,.6))}
+.tile{position:absolute;background-image:url(logo.webp);background-size:600% 600%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.55);will-change:transform;border-radius:3px}
+.asmtext .sh{font-size:clamp(46px,6vw,90px)}
+.asmtext .pct{font-family:Bangers;font-size:clamp(60px,9vw,140px);color:var(--org);-webkit-text-stroke:3px var(--blk);line-height:1}
+.asmtext .say{margin-top:10px;font-size:20px;font-weight:800;opacity:0;transition:opacity .4s}
+.asmtext .say.on{opacity:1}
+/* story comic */
+.story{padding:120px 0 80px;background:linear-gradient(180deg,var(--blk),#1d0f05 40%,var(--blk))}
+.comic{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:40px}
+.panel{background:var(--cream);color:var(--blk);border:5px solid var(--blk);padding:22px;position:relative;box-shadow:8px 8px 0 var(--gold);min-height:240px;opacity:0;transform:translateY(40px) rotate(var(--r,0deg));transition:.6s cubic-bezier(.2,1.4,.4,1)}
+.panel.in{opacity:1;transform:translateY(0) rotate(var(--r,0deg))}
+.panel .date{position:absolute;top:-16px;left:16px;background:var(--blk);color:var(--gold);font-family:Bangers;font-size:20px;padding:3px 12px;letter-spacing:.06em}
+.panel h3{font-family:Bangers;font-size:36px;letter-spacing:.03em;line-height:1;margin:8px 0 10px}
+.panel p{font-size:16px;line-height:1.5}
+.p1{grid-column:span 4;--r:-1deg;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+.p1 .rep{background:#fff;border:3px solid var(--blk);border-radius:16px;padding:12px 14px;font-size:14px}
+.p1 .rep b{display:block;font-size:13px;color:#555}
+.p1 .rep .w{font-size:40px;font-family:Bangers;letter-spacing:.04em}
+.p2{grid-column:span 2;--r:1.5deg;background:var(--org);color:#fff}
+.p2 .num{font-family:Bangers;font-size:120px;line-height:.85;color:var(--yel);-webkit-text-stroke:3px var(--blk)}
+.p3{grid-column:span 3;--r:1deg;background:#fff}
+.weibo{border:3px solid var(--blk);border-radius:12px;overflow:hidden;margin-top:6px}
+.weibo .top{background:#ff8200;color:#fff;font-weight:900;padding:8px 12px;display:flex;justify-content:space-between}
+.weibo .row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid #eee;font-size:15px}
+.weibo .row .n{font-family:Bangers;font-size:24px;color:#ff3b00;width:24px}
+.weibo .row .hot{margin-left:auto;background:#ff3b00;color:#fff;font-size:12px;padding:2px 6px;border-radius:4px;font-weight:800}
+.weibo .row.dim{opacity:.45}
+.p4{grid-column:span 3;--r:-1.5deg;background:var(--gold)}
+.p4 .meaning{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.p4 .meaning span{background:var(--blk);color:var(--yel);padding:6px 12px;border-radius:999px;font-weight:800;font-size:14px}
+.p5{grid-column:span 6;--r:0deg;background:var(--blk);color:var(--cream);border-color:var(--gold);display:flex;gap:24px;align-items:center}
+.p5 img{width:140px;border-radius:16px;border:4px solid var(--gold)}
+.p5 h3{color:var(--yel)}
+.src{font-size:13px;margin-top:10px;opacity:.75}
+/* receipts */
+.receipts{padding:90px 0;background:var(--gold);color:var(--blk);border-block:6px solid var(--blk)}
+.receipts .sh{color:var(--blk);-webkit-text-stroke:0;text-shadow:5px 5px 0 var(--cream)}
+.receipts .sub{color:#3a2a05}
+.xgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-top:36px;align-items:start}
+.xcard{background:var(--blk);border:5px solid var(--blk);border-radius:22px;padding:14px;box-shadow:10px 10px 0 var(--org);position:relative}
+.xcard .lab{position:absolute;top:-18px;right:20px;background:var(--org);color:#fff;font-family:Bangers;font-size:22px;padding:4px 14px;border:3px solid var(--blk);border-radius:10px;transform:rotate(3deg);z-index:2}
+.xcard .twitter-tweet{margin:0 auto!important}
+.xside{display:grid;gap:28px}
+.xfall{color:var(--cream);padding:18px;font-size:16px}
+.xfall a{color:var(--yel);font-weight:800}
+/* lab */
+.wowlab{padding:110px 0;background:radial-gradient(circle at 50% 30%,rgba(255,106,26,.35),transparent 60%),var(--blk)}
+.labgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;align-items:center}
+.wowbtn{width:min(380px,80vw);aspect-ratio:1;border-radius:50%;border:8px solid var(--blk);cursor:pointer;justify-self:center;position:relative;
+background:radial-gradient(circle at 35% 30%,#ffe98a,var(--gold) 45%,#b07800);box-shadow:0 18px 0 #6b4800,0 18px 0 8px var(--blk),0 0 80px rgba(243,186,47,.5);
+font-family:Bangers;font-size:clamp(90px,10vw,140px);color:var(--blk);letter-spacing:.04em;transition:transform .08s,box-shadow .08s;user-select:none;-webkit-tap-highlight-color:transparent}
+.wowbtn:active,.wowbtn.hit{transform:translateY(14px);box-shadow:0 4px 0 #6b4800,0 4px 0 8px var(--blk),0 0 120px rgba(255,106,26,.8)}
+.wowbtn small{display:block;font-size:20px;letter-spacing:.1em;margin-top:-6px}
+.meter{background:var(--ink);border:4px solid var(--gold);border-radius:24px;padding:26px}
+.meter .count{font-family:Bangers;font-size:clamp(70px,8vw,120px);color:var(--yel);line-height:1;-webkit-text-stroke:2px var(--blk)}
+.meter .lvl{font-family:Bangers;font-size:32px;color:var(--org);margin:4px 0 14px}
+.bar{height:26px;border:3px solid var(--gold);border-radius:999px;overflow:hidden;background:#000}
+.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--gold) 0 14px,var(--org) 14px 28px);transition:width .2s}
+.meter .hint{margin-top:12px;font-size:14px;opacity:.75}
+.maker{margin-top:70px;display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center}
+.maker h3{font-family:Bangers;font-size:48px;color:var(--yel);letter-spacing:.03em}
+.maker p{color:#f2d9a6;margin:8px 0 16px;line-height:1.5}
+.maker input{width:100%;padding:14px 16px;border-radius:12px;border:3px solid var(--gold);background:#000;color:var(--cream);font-size:17px;font-family:inherit;margin-bottom:14px}
+.maker .row{display:flex;gap:10px;flex-wrap:wrap}
+.maker canvas{width:100%;border:5px solid var(--blk);outline:3px solid var(--gold);border-radius:12px;box-shadow:12px 12px 0 var(--org)}
+/* gallery bento */
+.gallery{padding:100px 0;background:#120a04}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px;margin-top:40px}
+.bento figure{position:relative;overflow:hidden;border:4px solid var(--blk);outline:3px solid var(--gold);border-radius:18px;cursor:zoom-in;background:#000}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.bento figure:hover img{transform:scale(1.07)}
+.bento figcaption{position:absolute;left:10px;bottom:10px;background:var(--yel);color:var(--blk);font-family:Bangers;font-size:20px;padding:3px 12px;border-radius:8px;border:2px solid var(--blk);letter-spacing:.05em}
+.bento{grid-template-areas:"a a b b" "a a c d" "e e c g" "f f c g"}.b1{grid-area:a}.b2{grid-area:b}.b3{grid-area:c}.b4{grid-area:d}.b5{grid-area:e}.b6{grid-area:f}.b7{grid-area:g}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;place-items:center;z-index:90;padding:20px;cursor:zoom-out}
+.lb.on{display:grid}.lb img{max-height:90vh;border:5px solid var(--gold);border-radius:12px}
+/* tokenomics */
+.toke{padding:100px 0}
+.stickers{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.stk{background:var(--cream);color:var(--blk);border:5px solid var(--blk);border-radius:26px;padding:26px 20px;text-align:center;box-shadow:8px 8px 0 var(--gold);transform:rotate(var(--r));transition:transform .2s}
+.stk:hover{transform:rotate(0) scale(1.05)}
+.stk .v{font-family:Bangers;font-size:clamp(46px,5vw,72px);line-height:1;color:var(--org);-webkit-text-stroke:2px var(--blk)}
+.stk .k{font-weight:900;text-transform:uppercase;letter-spacing:.08em;margin-top:6px}
+.stk .d{font-size:14px;margin-top:6px;opacity:.75}
+/* buy */
+.buy{padding:100px 0;background:linear-gradient(180deg,var(--blk),#1f0f04)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.step{border:4px solid var(--gold);border-radius:20px;padding:24px 20px;background:rgba(243,186,47,.06);position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-28px;left:16px;font-family:Bangers;font-size:64px;color:var(--yel);-webkit-text-stroke:3px var(--blk);text-shadow:4px 4px 0 var(--org)}
+.step h4{font-family:Bangers;font-size:30px;color:var(--gold);margin:16px 0 8px;letter-spacing:.04em}
+.step p{font-size:15px;line-height:1.5;color:#f2d9a6}
+.buyrow{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;align-items:center}
+.chart{margin-top:40px;border:5px solid var(--gold);border-radius:20px;overflow:hidden;background:#000;min-height:220px;display:grid;place-items:center}
+.chart iframe{width:100%;height:520px;border:0}
+.chart .soon{font-family:Bangers;font-size:clamp(34px,5vw,60px);color:var(--gold);text-align:center;padding:40px}
+.chart .soon small{display:block;font-family:Rubik;font-size:16px;color:#f2d9a6;letter-spacing:0;margin-top:8px}
+footer{padding:60px 5vw 40px;text-align:center;border-top:4px solid var(--gold);background:#000}
+footer .fw{font-family:Bangers;font-size:clamp(80px,14vw,200px);line-height:.85;color:transparent;-webkit-text-stroke:3px var(--gold)}
+footer .soc{display:flex;gap:12px;justify-content:center;margin:20px 0}
+footer .soc a{border:3px solid var(--gold);color:var(--gold);padding:8px 16px;border-radius:12px;text-decoration:none;font-weight:800}
+footer p{font-size:13px;opacity:.6;max-width:760px;margin:10px auto 0;line-height:1.6}
+.toast{visibility:hidden;opacity:0;position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(120px);background:var(--gold);color:var(--blk);font-family:Bangers;font-size:24px;padding:10px 22px;border:3px solid var(--blk);border-radius:12px;z-index:99;transition:transform .3s}
+.toast.on{visibility:visible;opacity:1;transform:translateX(-50%) translateY(0)}
+.pop{position:fixed;pointer-events:none;z-index:95;font-family:Bangers;color:var(--yel);-webkit-text-stroke:2px var(--blk);animation:popup 1s ease-out forwards}
+@keyframes popup{0%{transform:translate(-50%,-50%) scale(.3);opacity:1}100%{transform:translate(-50%,-180%) scale(1.4) rotate(var(--rr));opacity:0}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:94}
+@media (max-width:960px){
+ .hero{grid-template-columns:1fr;padding-top:80px;text-align:left}
+ .poster{margin:30px 0 90px}
+ .poster .burst{width:120px;height:120px;font-size:20px;top:-50px}
+ .breaking nav a:not(.buy){display:none}
+ .assemble .stick{grid-template-columns:1fr;align-content:center;gap:24px;text-align:center}
+ .tiles{width:min(86vw,460px)}
+ .comic{grid-template-columns:1fr}.comic .panel{grid-column:auto!important}
+ .p1{grid-template-columns:1fr}.p5{flex-direction:column;text-align:center}
+ .xgrid,.labgrid,.maker{grid-template-columns:1fr}
+ .bento{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+ .bento{grid-template-areas:"a a" "a a" "b b" "c d" "c g" "e e" "f f"}
+ .frame img{aspect-ratio:3/1;object-position:50% 50%}
+ .fl{opacity:.35}
+ .poster .logo{width:34%;left:-4px;bottom:-64px;border-width:3px;border-radius:14px}
+ .poster{margin:60px 0 80px}
+ .stickers,.steps{grid-template-columns:repeat(2,1fr)}
+ .steps{row-gap:40px}
+}
+@media (max-width:520px){
+ .breaking .tag{font-size:17px;padding:0 20px 0 10px}
+ .bigwow b{-webkit-text-stroke:3px var(--blk);text-shadow:4px 4px 0 var(--org),8px 8px 0 var(--blk)}
+ .stickers,.steps{grid-template-columns:1fr}
+ .btn{font-size:21px;padding:10px 18px}
+ .ca .lab{display:none}
+ .bento{grid-auto-rows:140px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<header class="breaking">
+ <div class="tag bang"><i></i>BREAKING</div>
+ <div class="tick"><span>Elon Musk replies “Wow” — again ✦ 马斯克发Wow成网络热梗 trends on Weibo ✦ the internet tries to decode one word ✦ $WOW enters the chat ✦ one word, four replies, whole internet ✦ Wow. ✦</span></div>
+ <nav><a href="#story">Story</a><a href="#receipts">Receipts</a><a href="#lab">Wow Lab</a><a href="#gallery">Gallery</a><a href="#buy" class="buy">Buy</a></nav>
+</header>
+
+<section class="hero" id="top">
+ <div class="floaters" id="floaters"></div>
+ <div class="wowstack">
+  <span class="kicker">马斯克发Wow成网络热梗 🔥</span>
+  <h1 class="bigwow" aria-label="WOW"><b>W</b><b>O</b><b>W</b></h1>
+  <div class="ticker" data-ticker>$WOW</div>
+  <p class="lede">Elon didn’t write a thread. He didn’t write a sentence. He wrote <em>one word</em>, again and again, and the whole internet stopped to decode it. Now it’s a coin. <em>Wow.</em></p>
+  <div class="ctas">
+   <a class="btn g" data-buy href="#buy">🚀 BUY $WOW</a>
+   <a class="btn o" href="#lab">💥 PRESS WOW</a>
+   <a class="btn k" data-chart href="#buy">📈 CHART</a>
+  </div>
+  <div class="ca"><span class="lab">CA</span><code data-ca>0xcomingsoon</code><button data-copy>COPY</button></div>
+  <div class="chainpill"><i></i><span data-chainname>BNB Smart Chain</span></div>
+ </div>
+ <div class="poster">
+  <div class="burst">ELON<br>SAID<br>IT!</div>
+  <div class="frame"><img src="banner.webp" alt="$WOW banner: Elon Musk with a giant gold WOW bubble" width="1500" height="500"><span class="cap">ONE WORD. WHOLE INTERNET.</span></div>
+  <img class="logo" src="logo.webp" alt="$WOW logo" width="496" height="363">
+ </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="assemble" id="assemble">
+ <div class="stick">
+  <div class="tiles" id="tiles"></div>
+  <div class="asmtext">
+   <h2 class="sh">ASSEMBLING<br>THE WOW</h2>
+   <div class="pct"><span id="pct">0</span>%</div>
+   <p class="say" id="say">Face: locked. Grin: maximum. Bubble: WOW. 🟡</p>
+  </div>
+ </div>
+</section>
+
+<section class="story" id="story">
+ <div class="wrap">
+  <h2 class="sh">HOW ONE WORD<br>BROKE THE INTERNET</h2>
+  <p class="sub" style="margin-top:16px">No thread. No essay. No context. Just the richest man on Earth replying “Wow”, and millions of people arguing about what he meant.</p>
+  <div class="comic">
+   <div class="panel p1">
+    <div><span class="date">DEC 10–11, 2026</span><h3>THE REPLIES</h3><p>Under one viral post after another, Elon drops the same thing: <b>“Wow.”</b> One of them, a quote-post on Dec 10, pulls 18K+ likes and millions of views. No explanation. No follow-up.</p></div>
+    <div style="display:grid;gap:10px">
+     <div class="rep"><b>@elonmusk · Dec 10</b><span class="w">Wow</span></div>
+     <div class="rep" style="margin-left:24px"><b>@elonmusk · replying to @aviancapital</b><span class="w">Wow</span></div>
+     <div class="rep"><b>@elonmusk · replying to @IfindRetards</b><span class="w">Wow</span></div>
+    </div>
+   </div>
+   <div class="panel p2"><span class="date">THE COUNT</span><div class="num">4+</div><h3>POSTS. ONE WORD.</h3><p>Chinese media counted at least four separate threads where Elon’s entire reply was “Wow”. 马斯克连发四个Wow.</p></div>
+   <div class="panel p3"><span class="date">DEC 12 · WEIBO</span><h3>HOT SEARCH</h3>
+    <div class="weibo">
+     <div class="top"><span>微博热搜</span><span>LIVE</span></div>
+     <div class="row"><span class="n">1</span><b>马斯克发Wow成网络热梗</b><span class="hot">爆</span></div>
+     <div class="row dim"><span class="n">2</span>马斯克连发四个Wow</div>
+     <div class="row dim"><span class="n">3</span>Wow到底什么意思</div>
+    </div>
+    <p class="src">#1 is the real Weibo trending topic. Rows 2–3 are illustrative.</p>
+   </div>
+   <div class="panel p4"><span class="date">THE DEBATE</span><h3>WHAT DID HE MEAN?</h3><p>Shock? Sarcasm? Approval? The internet couldn’t agree, so it did what the internet does: turned it into a meme. When something wild happens, you just say it in that voice:</p>
+    <div class="meaning"><span>😮 WOW = shocked</span><span>🙄 WOW = sarcastic</span><span>👏 WOW = respect</span><span>🚀 WOW = buy</span></div>
+   </div>
+   <div class="panel p5"><span class="date">DEC 12 · THE COIN</span><img src="logo.webp" alt="$WOW logo"><div><h3>$WOW IS BORN</h3><p>The grin, the bubble, the one word everyone is saying. $WOW turns Elon’s most powerful reply into a meme you can hold. Supply 1,000,000,000. Tax 1% / 1%. Vibes: wow.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="receipts" id="receipts">
+ <div class="wrap">
+  <h2 class="sh">THE RECEIPTS</h2>
+  <p class="sub" style="margin-top:14px">Straight from the source. These are Elon’s own posts.</p>
+  <div class="xgrid">
+   <div class="xcard"><span class="lab">THE BIG ONE</span>
+    <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><p lang="en" dir="ltr">Wow</p>&mdash; Elon Musk (@elonmusk) <a href="https://twitter.com/elonmusk/status/2131088514662240600">December 10, 2026</a></blockquote>
+   </div>
+   <div class="xside">
+    <div class="xcard"><span class="lab">WOW #2</span>
+     <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-conversation="none"><p lang="en" dir="ltr">Wow</p>&mdash; Elon Musk (@elonmusk) <a href="https://twitter.com/elonmusk/status/2131292396705157273">December 11, 2026</a></blockquote>
+    </div>
+    <div class="xcard"><span class="lab">WOW #3</span>
+     <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-conversation="none"><p lang="en" dir="ltr">Wow</p>&mdash; Elon Musk (@elonmusk) <a href="https://twitter.com/elonmusk/status/2131102984927141904">December 10, 2026</a></blockquote>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="wowlab" id="lab">
+ <div class="wrap">
+  <h2 class="sh">THE WOW LAB</h2>
+  <p class="sub" style="margin-top:14px">Press the button. Say it like Elon. Push the whole site to MAXIMUM WOW.</p>
+  <div class="labgrid">
+   <button class="wowbtn" id="wowbtn" aria-label="Press to say wow">WOW<small>PRESS ME</small></button>
+   <div class="meter">
+    <div style="font-weight:900;letter-spacing:.1em;color:var(--gold)">YOUR WOWS</div>
+    <div class="count" id="count">0</div>
+    <div class="lvl" id="lvl">LEVEL 0 · mild interest</div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="hint">Mash it. Every 10 wows levels you up. Saved on this device.</div>
+   </div>
+  </div>
+  <div class="maker">
+   <div>
+    <h3>WOW-IFY ANYTHING</h3>
+    <p>Type any headline and Elon reacts with the only word he needs. Download it and post it.</p>
+    <input id="mkin" maxlength="80" value="My bags just did a 10x" aria-label="Headline">
+    <div class="row"><button class="btn g" id="mkgo">💬 MAKE IT</button><button class="btn o" id="mkdl">⬇ DOWNLOAD</button><button class="btn k" id="mkrand">🎲 RANDOM</button></div>
+   </div>
+   <canvas id="mk" width="1200" height="675"></canvas>
+  </div>
+ </div>
+</section>
+
+<section class="gallery" id="gallery">
+ <div class="wrap">
+  <h2 class="sh">WOW GALLERY</h2>
+  <p class="sub" style="margin-top:14px">Original $WOW art. Click to zoom.</p>
+  <div class="bento" id="bento">
+   <figure class="b1"><img loading="lazy" src="g1.webp" alt="Pop-art Elon shouting WOW"><figcaption>POP WOW</figcaption></figure>
+   <figure class="b2"><img loading="lazy" src="g2.webp" alt="Elon on Mars in a coin rain"><figcaption>MARS PAYDAY</figcaption></figure>
+   <figure class="b3"><img loading="lazy" src="g3.webp" alt="Billboards of Elon's grin"><figcaption>EVERY SCREEN</figcaption></figure>
+   <figure class="b4"><img loading="lazy" src="g4.webp" alt="Golden rocket launch"><figcaption>LIFTOFF</figcaption></figure>
+   <figure class="b5"><img loading="lazy" src="g6.webp" alt="Cybertruck with WOW plate on Mars"><figcaption>WOW PLATE</figcaption></figure>
+   <figure class="b6"><img loading="lazy" src="g5.webp" alt="Elon surfing a gold coin through space"><figcaption>COIN SURFER</figcaption></figure>
+   <figure class="b7"><img loading="lazy" src="g7.webp" alt="Elon trending on a phone with lanterns"><figcaption>热搜 #1</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="toke" id="tokenomics">
+ <div class="wrap">
+  <h2 class="sh">WOWNOMICS</h2>
+  <div class="stickers">
+   <div class="stk" style="--r:-3deg"><div class="v">1B</div><div class="k">Total supply</div><div class="d">1,000,000,000 $WOW</div></div>
+   <div class="stk" style="--r:2deg"><div class="v">1%</div><div class="k">Buy tax</div><div class="d">Small. Like the word.</div></div>
+   <div class="stk" style="--r:-2deg"><div class="v">1%</div><div class="k">Sell tax</div><div class="d">Keep it simple.</div></div>
+   <div class="stk" style="--r:3deg"><div class="v" data-chainshort>BSC</div><div class="k">Chain</div><div class="d" data-chainname>BNB Smart Chain</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="buy" id="buy">
+ <div class="wrap">
+  <h2 class="sh">HOW TO GET $WOW</h2>
+  <div class="steps">
+   <div class="step"><h4>GET A WALLET</h4><p>Install <span data-wallet>MetaMask or Trust Wallet</span> and set it to <span data-chainname>BNB Smart Chain</span>.</p></div>
+   <div class="step"><h4>LOAD <span data-native>BNB</span></h4><p>Buy <span data-native>BNB</span> on an exchange and send it to your wallet for the swap and gas.</p></div>
+   <div class="step"><h4>OPEN <span data-dexname>PANCAKESWAP</span></h4><p>Connect your wallet and paste the official $WOW contract address below.</p></div>
+   <div class="step"><h4>SAY WOW</h4><p>Swap for $WOW, hold, and reply “Wow” to everything. You’ve earned it.</p></div>
+  </div>
+  <div class="buyrow">
+   <div class="ca" style="flex:1;min-width:260px"><span class="lab">CA</span><code data-ca>0xcomingsoon</code><button data-copy>COPY</button></div>
+   <a class="btn g" data-buy href="#">🥞 <span data-dexname>PANCAKESWAP</span></a>
+   <a class="btn k" data-explorer href="#">🔍 <span data-explorername>BSCSCAN</span></a>
+  </div>
+  <div class="chart" id="chart"></div>
+ </div>
+</section>
+
+<footer>
+ <div class="fw">WOW</div>
+ <div class="soc" id="soc"></div>
+ <p>$WOW is a meme coin made for fun, with no intrinsic value or expectation of financial return. It is not affiliated with, endorsed by, or connected to Elon Musk, X, Tesla or SpaceX. Crypto is risky; only use what you can afford to lose.</p>
+ <p>© 2026 $WOW</p>
+</footer>
+<div class="lb" id="lb"><img alt=""></div>
+<div class="toast" id="toast">COPIED! WOW.</div>
+
+<script>
+/* ===== CONFIG: change chain / ca here and everything updates ===== */
+const CONFIG = {
+  chain: "bsc",               // "bsc" | "eth" | "base" | "sol"
+  ca: "0xcomingsoon",
+  ticker: "$WOW",
+  socials: { x: "", telegram: "", website: "" },  // empty = hidden
+  presets: {
+    bsc:  { name:"BNB Smart Chain", short:"BSC", native:"BNB", wallet:"MetaMask or Trust Wallet", dex:"PancakeSwap", explorerName:"BscScan",
+            buy:ca=>"https://pancakeswap.finance/swap?outputCurrency="+ca+"&chain=bsc", explorer:ca=>"https://bscscan.com/token/"+ca, chart:ca=>"https://dexscreener.com/bsc/"+ca, embed:ca=>"https://dexscreener.com/bsc/"+ca+"?embed=1&theme=dark&info=0" },
+    eth:  { name:"Ethereum", short:"ETH", native:"ETH", wallet:"MetaMask or Rabby", dex:"Uniswap", explorerName:"Etherscan",
+            buy:ca=>"https://app.uniswap.org/swap?outputCurrency="+ca+"&chain=mainnet", explorer:ca=>"https://etherscan.io/token/"+ca, chart:ca=>"https://dexscreener.com/ethereum/"+ca, embed:ca=>"https://dexscreener.com/ethereum/"+ca+"?embed=1&theme=dark&info=0" },
+    base: { name:"Base", short:"BASE", native:"ETH", wallet:"Coinbase Wallet or MetaMask", dex:"Uniswap", explorerName:"BaseScan",
+            buy:ca=>"https://app.uniswap.org/swap?outputCurrency="+ca+"&chain=base", explorer:ca=>"https://basescan.org/token/"+ca, chart:ca=>"https://dexscreener.com/base/"+ca, embed:ca=>"https://dexscreener.com/base/"+ca+"?embed=1&theme=dark&info=0" },
+    sol:  { name:"Solana", short:"SOL", native:"SOL", wallet:"Phantom or Solflare", dex:"Jupiter", explorerName:"Solscan",
+            buy:ca=>"https://jup.ag/swap/SOL-"+ca, explorer:ca=>"https://solscan.io/token/"+ca, chart:ca=>"https://dexscreener.com/solana/"+ca, embed:ca=>"https://dexscreener.com/solana/"+ca+"?embed=1&theme=dark&info=0" }
+  }
+};
+/* ================================================================ */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const P=CONFIG.presets[CONFIG.chain]||CONFIG.presets.bsc;
+const live=!/comingsoon/i.test(CONFIG.ca)&&CONFIG.ca.length>20;
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1600)}
+$$("[data-ca]").forEach(e=>e.textContent=CONFIG.ca);
+$$("[data-ticker]").forEach(e=>e.textContent=CONFIG.ticker);
+$$("[data-chainname]").forEach(e=>e.textContent=P.name);
+$$("[data-chainshort]").forEach(e=>e.textContent=P.short);
+$$("[data-native]").forEach(e=>e.textContent=P.native);
+$$("[data-wallet]").forEach(e=>e.textContent=P.wallet);
+$$("[data-dexname]").forEach(e=>e.textContent=P.dex.toUpperCase());
+$$("[data-explorername]").forEach(e=>e.textContent=P.explorerName.toUpperCase());
+function wire(sel,fn){$$(sel).forEach(a=>{if(live){a.href=fn(CONFIG.ca);a.target="_blank";a.rel="noopener"}else a.addEventListener("click",ev=>{if(a.getAttribute("href")==="#"){ev.preventDefault()}toast("CA COMING SOON 👀")})})}
+wire("[data-buy]",P.buy);wire("[data-chart]",P.chart);wire("[data-explorer]",P.explorer);
+$("#chart").innerHTML=live?'<iframe title="'+CONFIG.ticker+' chart" src="'+P.embed(CONFIG.ca)+'" loading="lazy"></iframe>':'<div class="soon">📈 CHART LOADS AT LAUNCH<small>Live '+P.dex+' chart appears here as soon as the contract is out.</small></div>';
+$$("[data-copy]").forEach(b=>b.onclick=()=>{navigator.clipboard?.writeText(CONFIG.ca).then(()=>toast("COPIED! WOW."),()=>toast(CONFIG.ca));wowBurst(b)});
+const socLabels={x:"𝕏 X",telegram:"✈ Telegram",website:"🌐 Website"};
+$("#soc").innerHTML=Object.entries(CONFIG.socials).filter(([k,v])=>v).map(([k,v])=>'<a href="'+v+'" target="_blank" rel="noopener">'+socLabels[k]+'</a>').join("");
+if(!$("#soc").innerHTML)$("#soc").hidden=true;
+
+/* floaters */
+(()=>{const f=$("#floaters"),items=["🚀","🪙","💬","🟡","🚀","🪙","WOW","WOW","WOW!","🔥","✨","🌕"];
+for(let i=0;i<16;i++){const s=document.createElement("span"),it=items[i%items.length];s.className="fl"+(/WOW/.test(it)?" bub":"");s.textContent=it;
+s.style.left=(Math.random()*96)+"%";s.style.animationDuration=(10+Math.random()*12)+"s";s.style.animationDelay=(-Math.random()*20)+"s";s.style.fontSize=/WOW/.test(it)?(16+Math.random()*12)+"px":(24+Math.random()*26)+"px";f.appendChild(s)}})();
+/* marquee */
+$("#mq").innerHTML=Array(2).fill(["WOW","哇","$WOW","WOW.","马斯克发Wow","WOW!!","ELON SAID IT","WOW"].map(t=>"<span>"+t+"</span>").join("")).join("");
+
+/* assemble tiles */
+(()=>{const T=$("#tiles"),N=6,tiles=[];for(let r=0;r<N;r++)for(let c=0;c<N;c++){const d=document.createElement("div");d.className="tile";
+d.style.cssText="width:"+(100/N)+"%;height:"+(100/N)+"%;left:"+(c*100/N)+"%;top:"+(r*100/N)+"%;background-position:"+(c*100/(N-1))+"% "+(r*100/(N-1))+"%";
+d._dx=(Math.random()-.5)*900;d._dy=(Math.random()-.5)*700;d._rot=(Math.random()-.5)*540;T.appendChild(d);tiles.push(d)}
+const sec=$("#assemble"),pct=$("#pct"),say=$("#say");
+function upd(){const r=sec.getBoundingClientRect(),tot=sec.offsetHeight-innerHeight;let p=Math.min(1,Math.max(0,-r.top/(tot*.8)));const e=1-Math.pow(1-p,3);
+tiles.forEach(t=>{const k=1-e;t.style.transform="translate("+(t._dx*k)+"px,"+(t._dy*k)+"px) rotate("+(t._rot*k)+"deg) scale("+(1-k*.4)+")";t.style.opacity=.25+.75*e});
+pct.textContent=Math.round(p*100);T.classList.toggle("done",p>.98);say.classList.toggle("on",p>.98)}
+addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);upd()})();
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});$$(".panel").forEach(p=>io.observe(p));
+
+/* confetti */
+const cv=$("#confetti"),cx=cv.getContext("2d");let parts=[];function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener("resize",rs);
+function confetti(x,y,n=70){const cols=["#F3BA2F","#FFD84D","#FF6A1A","#FFF4D6","#E8361C"];for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=4+Math.random()*9;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-5,s:4+Math.random()*7,c:cols[i%5],r:Math.random()*6,vr:(Math.random()-.5)*.4,l:90})}if(!loop.on){loop.on=1;loop()}}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);parts=parts.filter(p=>p.l-->0);parts.forEach(p=>{p.vy+=.28;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.globalAlpha=Math.min(1,p.l/30);cx.fillRect(-p.s/2,-p.s/3,p.s,p.s*.66);cx.restore()});if(parts.length)requestAnimationFrame(loop);else{loop.on=0;cx.clearRect(0,0,cv.width,cv.height)}}
+function wowBurst(el){const r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;confetti(x,y,40);pop(x,y)}
+function pop(x,y){const w=["WOW!","Wow.","WOOOW","哇!","WOW!!"];const s=document.createElement("div");s.className="pop";s.textContent=w[Math.random()*w.length|0];s.style.left=x+"px";s.style.top=y+"px";s.style.fontSize=(36+Math.random()*40)+"px";s.style.setProperty("--rr",((Math.random()-.5)*40)+"deg");document.body.appendChild(s);setTimeout(()=>s.remove(),1000)}
+
+/* wow sound: formant-swept synth voice "w-ah-w" */
+let AC;function wowSound(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime,pitch=110+Math.random()*60;
+const o=AC.createOscillator();o.type="sawtooth";o.frequency.setValueAtTime(pitch*1.1,t);o.frequency.linearRampToValueAtTime(pitch*1.35,t+.18);o.frequency.linearRampToValueAtTime(pitch*.8,t+.6);
+const g=AC.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.35,t+.05);g.gain.setValueAtTime(.35,t+.45);g.gain.exponentialRampToValueAtTime(.001,t+.7);
+const f1=AC.createBiquadFilter(),f2=AC.createBiquadFilter();f1.type=f2.type="bandpass";f1.Q.value=6;f2.Q.value=8;
+f1.frequency.setValueAtTime(300,t);f1.frequency.linearRampToValueAtTime(780,t+.22);f1.frequency.linearRampToValueAtTime(320,t+.6);
+f2.frequency.setValueAtTime(650,t);f2.frequency.linearRampToValueAtTime(1150,t+.22);f2.frequency.linearRampToValueAtTime(700,t+.6);
+const m=AC.createGain();m.gain.value=2.2;o.connect(f1);o.connect(f2);f1.connect(m);f2.connect(m);m.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+.75)}catch(e){}}
+/* wow button */
+const LV=["mild interest","raised eyebrow","genuinely impressed","jaw on floor","Elon-level wow","MAXIMUM WOW","WOW GOD"];
+let n=+(localStorage.getItem("wowCount")||0);function render(){$("#count").textContent=n.toLocaleString();const l=Math.floor(n/10);$("#lvl").textContent="LEVEL "+l+" · "+LV[Math.min(l,LV.length-1)];$("#bar").style.width=(n%10)*10+"%"}render();
+$("#wowbtn").addEventListener("click",e=>{n++;localStorage.setItem("wowCount",n);render();wowSound();const b=e.currentTarget;b.classList.add("hit");setTimeout(()=>b.classList.remove("hit"),90);
+const r=b.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2,n%10===0?180:60);pop(r.left+Math.random()*r.width,r.top+Math.random()*r.height*.5);if(n%10===0)toast("LEVEL UP! "+LV[Math.min(n/10,LV.length-1)].toUpperCase())});
+
+/* meme maker */
+const logo=new Image();logo.src="logo.webp";const mk=$("#mk"),g=mk.getContext("2d");
+const RND=["The Fed just cut rates again","Starship caught by chopsticks","My portfolio is 100% memes","Someone sold the bottom again","Weibo hot search #1","Mars colony opens a Popeyes","Bought $WOW at launch","Dev is still building"];
+function wrap(t,x,y,mw,lh){const w=t.split(" ");let l="",ys=[];for(const s of w){const tt=l?l+" "+s:s;if(g.measureText(tt).width>mw&&l){ys.push(l);l=s}else l=tt}ys.push(l);ys.forEach((s,i)=>g.fillText(s,x,y+i*lh));return ys.length}
+function draw(){const W=1200,H=675;const gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,"#2a1206");gr.addColorStop(1,"#0b0906");g.fillStyle=gr;g.fillRect(0,0,W,H);
+g.fillStyle="rgba(243,186,47,.12)";for(let x=0;x<W;x+=18)for(let y=0;y<H;y+=18){g.beginPath();g.arc(x,y,2,0,7);g.fill()}
+g.fillStyle="#F3BA2F";g.fillRect(0,0,W,90);g.fillStyle="#0b0906";g.font="900 34px Rubik, sans-serif";g.textBaseline="middle";g.fillText("BREAKING",34,46);
+g.font="800 52px Rubik, sans-serif";g.fillStyle="#FFF4D6";g.textBaseline="top";wrap(($("#mkin").value||"Something wild happened").toUpperCase(),40,130,640,62);
+if(logo.complete&&logo.naturalWidth){const lw=470,lh=lw*logo.naturalHeight/logo.naturalWidth;g.save();g.translate(700,250);g.rotate(.03);g.fillStyle="#0b0906";g.fillRect(-8,-8,lw+16,lh+16);g.drawImage(logo,0,0,lw,lh);g.restore()}
+g.font="64px Bangers, Impact, sans-serif";g.fillStyle="#FF6A1A";g.textBaseline="alphabetic";g.fillText("ELON:",40,560);
+g.font="150px Bangers, Impact, sans-serif";g.lineWidth=10;g.strokeStyle="#0b0906";g.strokeText("WOW.",40,660);g.fillStyle="#FFD84D";g.fillText("WOW.",40,660);
+g.font="700 28px Rubik, sans-serif";g.fillStyle="#F3BA2F";g.textAlign="right";g.fillText(CONFIG.ticker,1160,650);g.textAlign="left"}
+logo.onload=draw;document.fonts?.ready.then(draw);draw();
+$("#mkgo").onclick=e=>{draw();wowBurst(e.currentTarget)};$("#mkin").oninput=draw;
+$("#mkrand").onclick=()=>{$("#mkin").value=RND[Math.random()*RND.length|0];draw()};
+$("#mkdl").onclick=()=>{draw();const a=document.createElement("a");a.download="wow-meme.png";a.href=mk.toDataURL("image/png");a.click()};
+/* lightbox */
+$$("#bento figure").forEach(f=>f.onclick=()=>{$("#lb img").src=$("img",f).src;$("#lb").classList.add("on")});$("#lb").onclick=()=>$("#lb").classList.remove("on");
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
